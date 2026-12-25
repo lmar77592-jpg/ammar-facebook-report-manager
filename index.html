@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#061b43"><meta name="description" content="مركز تنظيم البلاغات والأدلة">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+<title>AMMAR REPORT</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><div class="shield">✓</div><div><b>AMMAR FACEBOOK</b><strong>REPORT MANAGER</strong><small>مركز تنظيم البلاغات والأدلة</small></div></div>
+  <button class="menu" id="menuBtn" aria-label="القائمة">☰</button>
+</header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero"><div class="eyebrow">مركز البلاغات</div><h1>معاً.. لمجتمع أكثر أماناً</h1><p>نظّم بلاغاتك واحفظ الأدلة وتابع حالتها من مكان واحد.</p></div>
+  <div class="stats"><article><b id="pendingCount">0</b><span>قيد المتابعة</span></article><article><b id="totalCount">0</b><span>إجمالي البلاغات</span></article></div>
+  <section class="panel">
+    <h2>تقديم بلاغ جديد</h2>
+    <label>رابط الحساب أو المنشور</label><input id="url" type="url" placeholder="https://www.facebook.com/..." inputmode="url">
+    <label>نوع المخالفة</label><select id="type"><option value="">اختر نوع المخالفة</option><option>خطاب كراهية</option><option>تحرش ومضايقة</option><option>انتهاك الخصوصية</option><option>عنف أو محتوى خطير</option><option>احتيال ومعلومات مضللة</option><option>محتوى آخر</option></select>
+    <label>تفاصيل المخالفة والأدلة</label><textarea id="details" rows="4" placeholder="اكتب وصفاً دقيقاً لما شاهدته..."></textarea>
+    <label class="upload">＋ إرفاق صورة أو دليل (اختياري)<input id="evidence" type="file" accept="image/*,.pdf" multiple></label>
+    <button class="primary" id="saveBtn">حفظ البلاغ للمراجعة ←</button>
+    <p class="hint">يُحفظ البلاغ على هذا الجهاز. لا يتم إرسال بلاغ إلى فيسبوك تلقائياً.</p>
+  </section>
+  <div class="tiles"><button data-screen="records">▤ سجل البلاغات</button><button data-screen="evidencePage">▣ أرشيف الأدلة</button><button data-screen="help">ⓘ الإرشادات</button></div>
+</section>
+<section id="records" class="screen">
+  <div class="heading"><button class="back" data-screen="home">‹</button><h1>سجل البلاغات</h1></div>
+  <div id="recordList" class="list"></div>
+</section>
+<section id="evidencePage" class="screen">
+  <div class="heading"><button class="back" data-screen="home">‹</button><h1>أرشيف الأدلة</h1></div>
+  <div id="evidenceList" class="list"></div>
+</section>
+<section id="detail" class="screen">
+  <div class="heading"><button class="back" data-screen="records">‹</button><h1>تفاصيل البلاغ</h1></div>
+  <div id="detailContent" class="panel"></div>
+</section>
+<section id="help" class="screen">
+  <div class="heading"><button class="back" data-screen="home">‹</button><h1>الإرشادات</h1></div>
+  <div class="panel"><h2>طريقة استخدام المركز</h2><ol><li>أدخل رابطاً مباشراً للحساب أو المنشور.</li><li>اختر نوع المخالفة واكتب تفاصيل واقعية.</li><li>أرفق الأدلة ذات الصلة فقط.</li><li>احفظ البلاغ ثم راجعه من السجل.</li></ol><p>هذا التطبيق أداة لتنظيم البلاغات والأدلة فقط. لا يرسل بلاغات آلية ولا يضمن إزالة محتوى أو اتخاذ إجراء من المنصة.</p><a class="primary link" href="https://www.facebook.com/help/" target="_blank" rel="noopener">فتح مركز مساعدة فيسبوك الرسمي ↗</a><a class="secondary link" href="https://www.facebook.com/help/181495968648557" target="_blank" rel="noopener">معلومات الإبلاغ عن محتوى ↗</a></div>
+</section>
+<section id="login" class="screen">
+  <div class="loginbox"><div class="shield big">✓</div><h1>AMMAR REPORT</h1><p>تسجيل الدخول عبر Facebook غير مفعّل بعد.</p><p class="hint">يتطلب الربط الحقيقي إنشاء تطبيق في Meta for Developers وإضافة App ID وOAuth redirect URI. لن نطلب كلمة مرور فيسبوك داخل هذا التطبيق.</p><a class="primary link" href="https://developers.facebook.com/" target="_blank" rel="noopener">إعداد تطبيق Meta الرسمي ↗</a><button class="secondary" data-screen="home">متابعة بدون ربط</button></div>
+</section>
+</main>
+<nav class="bottom"><button class="navactive" data-screen="home">⌂<small>الرئيسية</small></button><button data-screen="records">▤<small>السجل</small></button><button data-screen="evidencePage">▣<small>الأدلة</small></button><button data-screen="help">⚙<small>الإرشادات</small></button></nav>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>

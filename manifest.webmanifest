@@ -1,0 +1,10 @@
+{
+  "name": "AMMAR FACEBOOK REPORT MANAGER",
+  "short_name": "AMMAR REPORT",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06142f",
+  "theme_color": "#061b43",
+  "lang": "ar",
+  "dir": "rtl"
+}
